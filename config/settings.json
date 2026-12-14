@@ -1,0 +1,14 @@
+{
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "top_k": 5,
+  "candidate_pool": 5,
+  "search_type": "mmr",
+  "mmr_fetch_multiplier": 3,
+  "mmr_lambda": 0.7,
+  "wiki_languages": ["ko", "en"],
+  "request_timeout": 30,
+  "cache_hours": 24,
+  "max_related_queries": 2,
+  "max_documents_per_query": 2
+}

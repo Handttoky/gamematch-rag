@@ -1,0 +1,1040 @@
+[
+  {
+    "game": {
+      "id": "steam-413150",
+      "name": "Stardew Valley",
+      "aliases": [
+        "스타듀 밸리"
+      ],
+      "genres": [
+        "인디",
+        "RPG",
+        "시뮬레이션"
+      ],
+      "platforms": [
+        "PC",
+        "Mac",
+        "Linux"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "ConcernedApe"
+      ],
+      "summary": "물려받은 농장에서 작물을 기르며 새로운 생활을 시작하는 게임입니다.",
+      "url": "https://store.steampowered.com/app/413150/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-413150:official-note",
+      "game_id": "steam-413150",
+      "title": "Stardew Valley 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/413150/",
+      "text": "물려받은 농장에서 작물을 기르며 새로운 생활을 시작하는 게임입니다.\n공식 스토어에 표시된 장르: 인디, RPG, 시뮬레이션\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "cozy",
+        "adventure"
+      ],
+      "headline": "내 속도로 자라는 하루.",
+      "intro": "물려받은 농장에 새로운 일상을 심어보세요. 작물을 기르고, 마을에서 나만의 삶을 만들어갑니다.",
+      "eyebrow": "오래 머물고 싶은 작은 일상"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-105600",
+      "name": "Terraria",
+      "aliases": [
+        "테라리아"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "Mac",
+        "Linux"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Re-Logic"
+      ],
+      "summary": "땅을 파고 전투·탐험·건설을 하는 액션 어드벤처 게임입니다.",
+      "url": "https://store.steampowered.com/app/105600/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-105600:official-note",
+      "game_id": "steam-105600",
+      "title": "Terraria 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/105600/",
+      "text": "땅을 파고 전투·탐험·건설을 하는 액션 어드벤처 게임입니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처, 인디, RPG\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "adventure",
+        "survival",
+        "challenge"
+      ],
+      "headline": "땅 아래엔, 또 다른 세상이.",
+      "intro": "땅을 파고, 싸우고, 탐험하고, 건설하세요. 무엇을 할지는 직접 정하는 모험입니다.",
+      "eyebrow": "세계를 만들어가는 모험"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-367520",
+      "name": "Hollow Knight",
+      "aliases": [
+        "할로우 나이트"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "platforms": [
+        "PC",
+        "Mac",
+        "Linux"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "Team Cherry"
+      ],
+      "summary": "손으로 그린 2D 스타일의 곤충 왕국을 탐험하는 액션 어드벤처입니다. 동굴을 탐색하고 생물과 전투하며 다른 곤충들을 만납니다.",
+      "url": "https://store.steampowered.com/app/367520/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-367520:official-note",
+      "game_id": "steam-367520",
+      "title": "Hollow Knight 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/367520/",
+      "text": "손으로 그린 2D 스타일의 곤충 왕국을 탐험하는 액션 어드벤처입니다. 동굴을 탐색하고 생물과 전투하며 다른 곤충들을 만납니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처, 인디\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "adventure",
+        "challenge"
+      ],
+      "headline": "고요한 왕국의 깊은 곳으로.",
+      "intro": "손으로 그린 2D 세계. 구불구불한 동굴을 탐험하고, 낯선 생명체와 싸우며 나만의 길을 찾습니다.",
+      "eyebrow": "아름다움과 도전 사이"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1145360",
+      "name": "Hades",
+      "aliases": [
+        "하데스"
+      ],
+      "genres": [
+        "액션",
+        "인디",
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "Supergiant Games"
+      ],
+      "summary": "지하 세계를 탈출하고 죽음의 신에게 도전하는 로그라이크 던전 탐색형 액션 게임입니다.",
+      "url": "https://store.steampowered.com/app/1145360/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1145360:official-note",
+      "game_id": "steam-1145360",
+      "title": "Hades 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1145360/",
+      "text": "지하 세계를 탈출하고 죽음의 신에게 도전하는 로그라이크 던전 탐색형 액션 게임입니다.\n공식 스토어에 표시된 장르: 액션, 인디, RPG\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "challenge",
+        "story"
+      ],
+      "headline": "이번에는, 지하 세계 밖으로.",
+      "intro": "한 번의 시도가 다음 도전으로 이어집니다. 지하 세계를 탈출하며 죽음의 신에게 도전하는 액션입니다.",
+      "eyebrow": "한 번만 더 하고 싶은 도전"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-620",
+      "name": "Portal 2",
+      "aliases": [
+        "포탈 2"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "platforms": [
+        "PC",
+        "Linux"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Valve"
+      ],
+      "summary": "퍼즐을 푸는 게임으로 싱글플레이와 협동 플레이를 지원합니다. 공식 소개에는 협동 퍼즐 제작 기능도 안내되어 있습니다.",
+      "url": "https://store.steampowered.com/app/620/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-620:official-note",
+      "game_id": "steam-620",
+      "title": "Portal 2 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/620/",
+      "text": "퍼즐을 푸는 게임으로 싱글플레이와 협동 플레이를 지원합니다. 공식 소개에는 협동 퍼즐 제작 기능도 안내되어 있습니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "puzzle",
+        "together"
+      ],
+      "headline": "생각의 문이 열리는 순간.",
+      "intro": "실험실에서 발상을 뒤집는 퍼즐을 만나보세요. 혼자서도, 친구와 협동해서도 즐길 수 있습니다.",
+      "eyebrow": "정답보다 흥미로운 발상"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-264710",
+      "name": "서브노티카",
+      "aliases": [
+        "서브노티카"
+      ],
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "Unknown Worlds Entertainment"
+      ],
+      "summary": "외계의 바다에서 장비를 제작하고 잠수함을 조종하며 탐험하고 생존하는 게임입니다. 산호초와 화산, 동굴 등 다양한 장소가 소개됩니다.",
+      "url": "https://store.steampowered.com/app/264710/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-264710:official-note",
+      "game_id": "steam-264710",
+      "title": "서브노티카 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/264710/",
+      "text": "외계의 바다에서 장비를 제작하고 잠수함을 조종하며 탐험하고 생존하는 게임입니다. 산호초와 화산, 동굴 등 다양한 장소가 소개됩니다.\n공식 스토어에 표시된 장르: 어드벤처, 인디\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "adventure",
+        "survival"
+      ],
+      "headline": "수면 아래, 처음 보는 세계.",
+      "intro": "경이로움과 위험이 공존하는 외계 바다. 장비를 만들고 잠수함을 조종하며 더 깊은 곳으로 향합니다.",
+      "eyebrow": "아직 발견하지 못한 풍경"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1245620",
+      "name": "ELDEN RING",
+      "aliases": [
+        "엘든 링"
+      ],
+      "genres": [
+        "액션",
+        "RPG"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "FromSoftware, Inc."
+      ],
+      "summary": "다크 판타지 세계를 배경으로 필드와 던전을 탐험하고 난관을 극복하는 액션 RPG입니다.",
+      "url": "https://store.steampowered.com/app/1245620/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1245620:official-note",
+      "game_id": "steam-1245620",
+      "title": "ELDEN RING 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1245620/",
+      "text": "다크 판타지 세계를 배경으로 필드와 던전을 탐험하고 난관을 극복하는 액션 RPG입니다.\n공식 스토어에 표시된 장르: 액션, RPG\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "challenge",
+        "adventure"
+      ],
+      "headline": "눈앞의 난관, 그 너머의 세계.",
+      "intro": "드넓은 필드와 던전을 탐험하는 다크 판타지. 미지의 장소를 발견하고 앞길을 막는 도전에 맞섭니다.",
+      "eyebrow": "극복하는 순간의 성취"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1091500",
+      "name": "Cyberpunk 2077",
+      "aliases": [
+        "사이버펑크 2077"
+      ],
+      "genres": [
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "summary": "나이트 시티라는 미래의 거대 도시를 배경으로 하는 오픈 월드 액션 어드벤처 RPG입니다.",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1091500:official-note",
+      "game_id": "steam-1091500",
+      "title": "Cyberpunk 2077 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "text": "나이트 시티라는 미래의 거대 도시를 배경으로 하는 오픈 월드 액션 어드벤처 RPG입니다.\n공식 스토어에 표시된 장르: RPG\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "story",
+        "adventure"
+      ],
+      "headline": "잠들지 않는 도시의 밤.",
+      "intro": "권력과 돈, 신체 개조가 지배하는 미래 도시. 위험한 거대 도시에서 펼쳐지는 오픈 월드 RPG입니다.",
+      "eyebrow": "네온 너머의 이야기"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-292030",
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "aliases": [
+        "더 위쳐 3"
+      ],
+      "genres": [
+        "RPG"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "summary": "전문 괴물 사냥꾼 게롤트가 양녀 시리를 찾는 다크 판타지 오픈 월드 롤플레잉 게임입니다.",
+      "url": "https://store.steampowered.com/app/292030/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-292030:official-note",
+      "game_id": "steam-292030",
+      "title": "The Witcher 3: Wild Hunt — Remastered 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/292030/",
+      "text": "전문 괴물 사냥꾼 게롤트가 양녀 시리를 찾는 다크 판타지 오픈 월드 롤플레잉 게임입니다.\n공식 스토어에 표시된 장르: RPG\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "story",
+        "adventure"
+      ],
+      "headline": "괴물을 쫓다, 이야기를 만나다.",
+      "intro": "다크 판타지의 오픈 월드에서 괴물 사냥꾼이 되어 여정을 떠납니다. 양녀를 찾는 퀘스트가 당신을 기다립니다.",
+      "eyebrow": "여행 끝에 남는 이야기"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1086940",
+      "name": "Baldur's Gate 3",
+      "aliases": [
+        "발더스 게이트 3"
+      ],
+      "genres": [
+        "어드벤처",
+        "RPG",
+        "전략"
+      ],
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Larian Studios"
+      ],
+      "summary": "던전 앤 드래곤 세계를 배경으로 하는 파티 기반 RPG입니다. 동료, 배신, 생존과 희생을 다루며 플레이어의 선택이 이야기에 영향을 줍니다.",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1086940:official-note",
+      "game_id": "steam-1086940",
+      "title": "Baldur's Gate 3 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "text": "던전 앤 드래곤 세계를 배경으로 하는 파티 기반 RPG입니다. 동료, 배신, 생존과 희생을 다루며 플레이어의 선택이 이야기에 영향을 줍니다.\n공식 스토어에 표시된 장르: 어드벤처, RPG, 전략\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "story",
+        "puzzle",
+        "together"
+      ],
+      "headline": "당신의 선택이 이야기가 된다.",
+      "intro": "동료와 배신, 생존과 희생의 이야기. 파티 기반 RPG에서 선택을 쌓으며 모험을 만들어갑니다.",
+      "eyebrow": "선택으로 이어지는 모험"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-632360",
+      "name": "Risk of Rain 2",
+      "aliases": [
+        "리스크 오브 레인 2"
+      ],
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Hopoo Games"
+      ],
+      "summary": "외계 행성에서 괴물과 전투하고 전리품을 조합하는 게임입니다. 공식 소개는 혼자 또는 친구와 함께 플레이할 수 있다고 안내합니다.",
+      "url": "https://store.steampowered.com/app/632360/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-632360:official-note",
+      "game_id": "steam-632360",
+      "title": "Risk of Rain 2 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/632360/",
+      "text": "외계 행성에서 괴물과 전투하고 전리품을 조합하는 게임입니다. 공식 소개는 혼자 또는 친구와 함께 플레이할 수 있다고 안내합니다.\n공식 스토어에 표시된 장르: 액션, 인디\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "challenge",
+        "space",
+        "together"
+      ],
+      "headline": "낯선 행성에서, 끝까지.",
+      "intro": "외계 행성에서 괴물과 싸우고 전리품을 조합하세요. 혼자서 혹은 친구와 함께 탈출을 향해 나아갑니다.",
+      "eyebrow": "혼자도, 함께도 도전"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-548430",
+      "name": "Deep Rock Galactic",
+      "aliases": [
+        "딥 락 갤럭틱"
+      ],
+      "genres": [
+        "액션"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Ghost Ship Games"
+      ],
+      "summary": "1~4인 협동 FPS입니다. 우주 드워프, 파괴 가능한 환경, 절차적으로 생성되는 동굴, 외계 괴물 무리가 주요 특징입니다.",
+      "url": "https://store.steampowered.com/app/548430/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-548430:official-note",
+      "game_id": "steam-548430",
+      "title": "Deep Rock Galactic 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/548430/",
+      "text": "1~4인 협동 FPS입니다. 우주 드워프, 파괴 가능한 환경, 절차적으로 생성되는 동굴, 외계 괴물 무리가 주요 특징입니다.\n공식 스토어에 표시된 장르: 액션\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "together",
+        "space",
+        "challenge"
+      ],
+      "headline": "어둠 속에서도, 동료와 함께.",
+      "intro": "우주 드워프가 되어 동굴로 향하세요. 파괴 가능한 지형과 외계 괴물 속에서 협력하는 FPS입니다.",
+      "eyebrow": "함께 내려가는 미지의 동굴"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-892970",
+      "name": "Valheim",
+      "aliases": [
+        "발헤임"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "Mac",
+        "Linux"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Iron Gate AB"
+      ],
+      "summary": "바이킹 문화를 바탕으로 한 자동 생성 사후 세계에서 탐험하고 생존하는 게임입니다. 공식 소개에는 1~10인 협동 및 전투와 건설이 안내됩니다.",
+      "url": "https://store.steampowered.com/app/892970/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-892970:official-note",
+      "game_id": "steam-892970",
+      "title": "Valheim 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/892970/",
+      "text": "바이킹 문화를 바탕으로 한 자동 생성 사후 세계에서 탐험하고 생존하는 게임입니다. 공식 소개에는 1~10인 협동 및 전투와 건설이 안내됩니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처, 인디, RPG\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "survival",
+        "adventure",
+        "together"
+      ],
+      "headline": "빈 땅에, 우리의 전설을.",
+      "intro": "바이킹 문화에서 출발한 사후 세계. 전투하고 건설하며, 혼자 또는 동료와 생존의 터전을 만듭니다.",
+      "eyebrow": "살아남고 만들어가는 세계"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-648800",
+      "name": "Raft",
+      "aliases": [
+        "래프트"
+      ],
+      "genres": [
+        "어드벤처",
+        "인디",
+        "시뮬레이션"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Redbeet Interactive"
+      ],
+      "summary": "바다에서 잔해를 모으고 암초를 탐색하며 떠다니는 집을 건설하는 생존 모험입니다. 혼자 또는 친구와 플레이하며 상어를 경계해야 합니다.",
+      "url": "https://store.steampowered.com/app/648800/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-648800:official-note",
+      "game_id": "steam-648800",
+      "title": "Raft 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/648800/",
+      "text": "바다에서 잔해를 모으고 암초를 탐색하며 떠다니는 집을 건설하는 생존 모험입니다. 혼자 또는 친구와 플레이하며 상어를 경계해야 합니다.\n공식 스토어에 표시된 장르: 어드벤처, 인디, 시뮬레이션\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "survival",
+        "together",
+        "adventure"
+      ],
+      "headline": "작은 뗏목이 집이 될 때까지.",
+      "intro": "드넓은 바다 위에서 잔해를 모으고 떠다니는 집을 지어보세요. 혼자 또는 친구와 생존하는 해양 모험입니다.",
+      "eyebrow": "바다 위에서 만드는 일상"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1966720",
+      "name": "Lethal Company",
+      "aliases": [
+        "리썰 컴퍼니"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "앞서 해보기"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Zeekerss"
+      ],
+      "summary": "버려진 위성에서 고철을 수집해 회사에 판매하는 협동 공포 게임입니다.",
+      "url": "https://store.steampowered.com/app/1966720/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1966720:official-note",
+      "game_id": "steam-1966720",
+      "title": "Lethal Company 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1966720/",
+      "text": "버려진 위성에서 고철을 수집해 회사에 판매하는 협동 공포 게임입니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처, 인디, 앞서 해보기\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "together",
+        "space",
+        "survival"
+      ],
+      "headline": "퇴근은, 무사히 돌아온 다음.",
+      "intro": "버려진 위성에서 고철을 모아 회사에 판매하는 협동 공포 게임. 동료와 함께 낯선 곳을 조사합니다.",
+      "eyebrow": "친구와 함께라면 덜 무서울까"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-945360",
+      "name": "Among Us",
+      "aliases": [
+        "어몽 어스"
+      ],
+      "genres": [
+        "캐주얼"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Innersloth"
+      ],
+      "summary": "4~15인이 즐기는 온라인 및 로컬 파티 게임입니다. 우주를 배경으로 협력과 배신을 다룹니다.",
+      "url": "https://store.steampowered.com/app/945360/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-945360:official-note",
+      "game_id": "steam-945360",
+      "title": "Among Us 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/945360/",
+      "text": "4~15인이 즐기는 온라인 및 로컬 파티 게임입니다. 우주를 배경으로 협력과 배신을 다룹니다.\n공식 스토어에 표시된 장르: 캐주얼\n확인한 플레이 모드: 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "together",
+        "space"
+      ],
+      "headline": "우리 중 누군가는 알고 있다.",
+      "intro": "우주에서 협력하거나 배신하는 파티 게임. 같은 공간에서 서로의 행동을 살피는 시간이 시작됩니다.",
+      "eyebrow": "협력과 의심 사이"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1794680",
+      "name": "Vampire Survivors",
+      "aliases": [
+        "뱀파이어 서바이버즈"
+      ],
+      "genres": [
+        "액션",
+        "캐주얼",
+        "인디",
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "poncle"
+      ],
+      "summary": "로그라이트 요소를 갖춘 고딕 호러 캐주얼 게임입니다. 다수의 어둠의 피조물을 상대하며 새벽까지 생존하는 것이 소개됩니다.",
+      "url": "https://store.steampowered.com/app/1794680/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1794680:official-note",
+      "game_id": "steam-1794680",
+      "title": "Vampire Survivors 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1794680/",
+      "text": "로그라이트 요소를 갖춘 고딕 호러 캐주얼 게임입니다. 다수의 어둠의 피조물을 상대하며 새벽까지 생존하는 것이 소개됩니다.\n공식 스토어에 표시된 장르: 액션, 캐주얼, 인디, RPG\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "challenge",
+        "survival"
+      ],
+      "headline": "새벽까지, 버텨낼 수 있을까.",
+      "intro": "몰려오는 어둠의 피조물과 맞서세요. 로그라이트 요소가 있는 고딕 호러 캐주얼 생존 게임입니다.",
+      "eyebrow": "선택을 쌓아 살아남기"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1174180",
+      "name": "Red Dead Redemption 2",
+      "aliases": [
+        "레드 데드 리뎀션 2"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이",
+        "협동",
+        "멀티플레이"
+      ],
+      "developers": [
+        "Rockstar Games"
+      ],
+      "summary": "아서 모건과 반 더 린드 갱단이 정부 요원과 현상금 사냥꾼에게 쫓기며 살아남기 위해 싸우는 이야기를 다룹니다.",
+      "url": "https://store.steampowered.com/app/1174180/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1174180:official-note",
+      "game_id": "steam-1174180",
+      "title": "Red Dead Redemption 2 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1174180/",
+      "text": "아서 모건과 반 더 린드 갱단이 정부 요원과 현상금 사냥꾼에게 쫓기며 살아남기 위해 싸우는 이야기를 다룹니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처\n확인한 플레이 모드: 싱글플레이, 협동, 멀티플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "story",
+        "adventure"
+      ],
+      "headline": "저무는 시대를 달리는 사람들.",
+      "intro": "정부 요원과 현상금 사냥꾼에게 쫓기는 무법자들. 험난한 미국의 심장부를 달리는 여정입니다.",
+      "eyebrow": "풍경 속으로 들어가는 이야기"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-646570",
+      "name": "Slay the Spire",
+      "aliases": [
+        "슬레이 더 스파이어"
+      ],
+      "genres": [
+        "인디",
+        "전략"
+      ],
+      "platforms": [
+        "PC",
+        "Mac",
+        "Linux"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "Mega Crit"
+      ],
+      "summary": "카드 게임과 로그라이크를 결합해 덱을 만들고 첨탑을 오르는 게임입니다.",
+      "url": "https://store.steampowered.com/app/646570/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-646570:official-note",
+      "game_id": "steam-646570",
+      "title": "Slay the Spire 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/646570/",
+      "text": "카드 게임과 로그라이크를 결합해 덱을 만들고 첨탑을 오르는 게임입니다.\n공식 스토어에 표시된 장르: 인디, 전략\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "puzzle",
+        "challenge"
+      ],
+      "headline": "한 장의 선택, 다음 층의 운명.",
+      "intro": "카드와 로그라이크가 만나는 모험. 덱을 만들어 적과 싸우며 첨탑을 오릅니다.",
+      "eyebrow": "생각할수록 깊어지는 도전"
+    }
+  },
+  {
+    "game": {
+      "id": "steam-1151640",
+      "name": "Horizon Zero Dawn™ Complete Edition",
+      "aliases": [
+        "호라이즌 제로 던"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "modes": [
+        "싱글플레이"
+      ],
+      "developers": [
+        "Guerrilla"
+      ],
+      "summary": "기계들이 지배하는 세계를 배경으로 주인공 에일로이의 탐험과 전투를 다루는 액션 RPG입니다.",
+      "url": "https://store.steampowered.com/app/1151640/",
+      "collected_at": "2026-10-22",
+      "license": "Public store facts and an original Korean summary. Store source linked.",
+      "cover_url": "",
+      "screenshots": []
+    },
+    "document": {
+      "id": "steam-1151640:official-note",
+      "game_id": "steam-1151640",
+      "title": "Horizon Zero Dawn™ Complete Edition 공식 소개 기반 요약",
+      "url": "https://store.steampowered.com/app/1151640/",
+      "text": "기계들이 지배하는 세계를 배경으로 주인공 에일로이의 탐험과 전투를 다루는 액션 RPG입니다.\n공식 스토어에 표시된 장르: 액션, 어드벤처, RPG\n확인한 플레이 모드: 싱글플레이\n이 요약은 공식 소개를 확인해 한국어로 새로 정리한 체험 자료이며 원문 전문이 아닙니다.",
+      "language": "ko",
+      "source_type": "공식 스토어 기반 요약",
+      "collected_at": "2026-10-22",
+      "license": "Original paraphrase; official source linked",
+      "own": true
+    },
+    "editorial": {
+      "themes": [
+        "story",
+        "adventure"
+      ],
+      "headline": "기계와 자연이 만나는 지평선.",
+      "intro": "치명적인 기계들이 지배하는 세계에서 사냥꾼의 여정을 따라가세요. 열린 세계에서 탐험과 전투를 이어갑니다.",
+      "eyebrow": "먼 미래에 남겨진 비밀"
+    }
+  }
+]
